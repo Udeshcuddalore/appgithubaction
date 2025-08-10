@@ -1,0 +1,11 @@
+# Python cache/compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+github_actions/
+venv/
+.venv/
+env/
+.env/
